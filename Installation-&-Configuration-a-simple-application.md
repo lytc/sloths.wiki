@@ -10,7 +10,7 @@ Install through Composer
 ```
 3. In your root project directory, run ```composer install```
 4. Config you web server
-  - Apache with .htaccess:
+- Apache with .htaccess:
 ```
 RewriteEngine On
 RewriteCond %{REQUEST_FILENAME} -s [OR]
@@ -19,7 +19,7 @@ RewriteCond %{REQUEST_FILENAME} -d
 RewriteRule ^.*$ - [NC,L]
 RewriteRule !\.(js|ico|gif|jpg|png|css)$ index.php [NC,L]
 
-  - Nginx:
+- Nginx:
 ```
 try_files $uri $uri/ /index.php?$args;
 ```
