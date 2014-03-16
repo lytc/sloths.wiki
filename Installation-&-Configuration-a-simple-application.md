@@ -1,4 +1,4 @@
-Install through Composer
+###Install through Composer
 1. Install [Composer](https://getcomposer.org/download/) if you has no Composer installed yet.
 2. Create composer.json in your root project directory with require lazy framework.
 ```json
@@ -8,21 +8,23 @@ Install through Composer
   }
 }
 ```
+
 3. In your root project directory, run ```composer install```
 4. Config you web server
-- Apache with .htaccess:
-```
-RewriteEngine On
-RewriteCond %{REQUEST_FILENAME} -s [OR]
-RewriteCond %{REQUEST_FILENAME} -l [OR]
-RewriteCond %{REQUEST_FILENAME} -d
-RewriteRule ^.*$ - [NC,L]
-RewriteRule !\.(js|ico|gif|jpg|png|css)$ index.php [NC,L]
-```
-- Nginx:
-```
-try_files $uri $uri/ /index.php?$args;
-```
+  + Apache with .htaccess:
+  ```
+  RewriteEngine On
+  RewriteCond %{REQUEST_FILENAME} -s [OR]
+  RewriteCond %{REQUEST_FILENAME} -l [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^.*$ - [NC,L]
+  RewriteRule !\.(js|ico|gif|jpg|png|css)$ index.php [NC,L]
+  ```
+  + Nginx:
+  ```
+  try_files $uri $uri/ /index.php?$args;
+  ```
+
 5. Create index.php file in your document root
 ```php
 <?php
@@ -40,3 +42,4 @@ $application->get('/::id', function($id) {
   echo 'The id is: ' . $id;
 });
 $application->run();
+```
