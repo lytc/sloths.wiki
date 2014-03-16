@@ -11,7 +11,7 @@ Install through Composer
 3. In your root project directory, run ```composer install```
 4. Config you web server
   - Apache with .htaccess
-    ```
+    ```htaccess
     RewriteEngine On
     RewriteCond %{REQUEST_FILENAME} -s [OR]
     RewriteCond %{REQUEST_FILENAME} -l [OR]
