@@ -18,7 +18,7 @@ RewriteCond %{REQUEST_FILENAME} -l [OR]
 RewriteCond %{REQUEST_FILENAME} -d
 RewriteRule ^.*$ - [NC,L]
 RewriteRule !\.(js|ico|gif|jpg|png|css)$ index.php [NC,L]
-
+```
 - Nginx:
 ```
 try_files $uri $uri/ /index.php?$args;
