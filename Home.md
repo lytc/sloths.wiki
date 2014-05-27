@@ -1,1 +1,1 @@
-Welcome to the lazy wiki!
+[Documentation](http://lytc.github.io/sloths/)
